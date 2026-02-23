@@ -1,0 +1,174 @@
+MIT License
+
+Copyright (c) 2026 NaviLib Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+ADDITIONAL LIABILITY DISCLAIMER AND TERMS
+================================================================================
+
+DISCLAIMER OF WARRANTIES AND LIABILITY
+
+1. NO WARRANTY OF ACCURACY OR FITNESS FOR PURPOSE
+   
+   This software is provided "as-is" without warranty of any kind, express or
+   implied. NaviLib is intended for educational and non-critical research
+   purposes only. The authors and contributors make no representation or
+   warranty regarding the accuracy, completeness, reliability, or fitness for
+   any particular purpose of the calculations, results, or data produced by
+   this software.
+
+2. MISSION-CRITICAL APPLICATIONS
+
+   This software is NOT suitable for mission-critical applications including,
+   but not limited to:
+   
+   - Navigation systems for aircraft, ships, or vehicles
+   - Military or defence applications
+   - Safety-critical systems
+   - Emergency or rescue operations
+   - Any application where failure could result in loss of life, serious injury,
+     or significant property damage
+   
+   Anyone intending to use this software in such applications does so at their
+   own risk and is solely responsible for ensuring appropriate independent
+   verification, testing, and safety measures.
+
+3. MARITIME NAVIGATION DISCLAIMER
+
+   This software is NOT a substitute for:
+   - Certified navigational equipment
+   - Professional mariners' training and expertise
+   - Electronic Chart Display and Information Systems (ECDIS)
+   - Proper maritime charts and publications
+   - Official navigation authorities and regulations
+   
+   All maritime navigation must comply with International Maritime Organization
+   (IMO) regulations and local maritime authorities' requirements.
+
+4. LIMITATIONS OF LIABILITY
+
+   In no event shall the authors, copyright holders, or contributors be liable
+   for any indirect, incidental, special, consequential, exemplary, or punitive
+   damages whatsoever, including but not limited to:
+   
+   - Loss of profits, revenue, data, or business opportunity
+   - Loss of use, goodwill, or reputation
+   - Personal injury or death
+   - Environmental damage
+   - Third-party claims or liabilities
+   
+   This limitation applies even if advised of the possibility of such damages
+   and regardless of the theory of liability (contract, tort, strict liability,
+   or otherwise).
+
+5. TOTAL LIABILITY CAP
+
+   The total aggregate liability of the authors and contributors under this
+   license shall not exceed the amount of €1 (one euro) or the
+   equivalent in local currency, regardless of the cause of action or the
+   basis of the claim.
+
+6. MATHEMATICAL PRECISION
+
+   The software performs calculations based on the WGS84 ellipsoid. Users must
+   be aware of the following limitations:
+   
+   - Floating-point arithmetic has inherent precision limitations
+   - Results are typically accurate to 6 decimal places at best
+   - Calculations near the poles or international date line may be unreliable
+   - Very long distance calculations may accumulate rounding errors
+   - Users are responsible for validating results independently
+
+7. NO LIABILITY FOR THIRD-PARTY CONTENT
+
+   This software may utilise standards and documents from third parties
+   (including the WGS84 standard and geodetic references). The authors and
+   contributors assume no liability for the accuracy or applicability of
+   third-party standards or specifications.
+
+8. INDEMNIFICATION
+
+   By using this software, you agree to indemnify, defend, and hold harmless
+   the authors, copyright holders, contributors, and their respective agents,
+   employees, and successors from and against all claims, damages, losses, and
+   costs (including legal fees) arising from:
+   
+   - Your use, misuse, or inability to use the software
+   - Your reliance on calculations or results produced by the software
+   - Your violation of any terms or conditions
+   - Any claim by third parties related to your use of the software
+
+9. DISCLAIMER OF PROFESSIONAL ADVICE
+
+   This software is not intended to provide professional navigation, maritime,
+   or engineering advice. Users requiring professional advice should consult
+   with qualified professionals licensed in the relevant jurisdiction.
+
+10. GEOGRAPHICAL AND JURISDICTIONAL LIMITS
+
+    This software is provided "as-is" without warranty in any jurisdiction.
+    The authors may not be subject to liability in all jurisdictions where
+    this software is used. Users must ensure compliance with all applicable
+    local, regional, national, and international laws and regulations in their
+    jurisdiction.
+
+11. COMPLIANCE AND REGULATORY DISCLAIMER
+
+    Users are solely responsible for:
+    
+    - Determining whether this software complies with applicable regulations
+    - Obtaining necessary certifications or approvals
+    - Maintaining compliance with relevant standards (ISO, IMO, etc.)
+    - Conducting independent testing and validation
+    - Implementing appropriate risk management strategies
+
+12. CONTINGENCY AND FORCE MAJEURE
+
+    The authors and contributors shall not be liable for any failure or delay
+    in performance resulting from circumstances beyond reasonable control,
+    including but not limited to acts of God, natural disasters, war, terrorism,
+    riots, embargoes, acts of civil or military authorities, fire, floods,
+    accidents, strikes, or shortages.
+
+13. SEVERABILITY
+
+    If any provision of this disclaimer is found to be unenforceable or invalid,
+    the remaining provisions shall continue in full force and effect to the
+    maximum extent permitted by applicable law.
+
+14. ENTIRE AGREEMENT
+
+    This disclaimer constitutes the entire agreement between you and the authors
+    regarding the software and supersedes all prior understandings or agreements,
+    whether written or oral, relating to such subject matter.
+
+================================================================================
+
+ACCEPTANCE OF TERMS
+
+Using this software constitutes acceptance of all terms and conditions stated
+in this licence and disclaimer. If you do not accept these terms, you must
+not use this software.
+
+For more information or to report issues, contact the authors.
+
+Last Updated: 22 February 2026
+Version: 0.1.0

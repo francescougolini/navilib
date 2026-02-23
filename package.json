@@ -1,0 +1,44 @@
+{
+  "name": "@navilib/navigation",
+  "version": "0.1.0",
+  "description": "Educational and research nautical navigation library. NOT for mission-critical applications. See LICENSE for disclaimer.",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./bearing": "./lib/Bearing.js",
+    "./coordinate": "./lib/Coordinate.js",
+    "./navigation": "./lib/Navigation.js",
+    "./validators": "./lib/Validators.js",
+    "./constants": "./lib/Constants.js",
+    "./errors": "./lib/Errors.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint lib/ index.js",
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "navigation",
+    "nautical",
+    "bearing",
+    "coordinate",
+    "ECDIS",
+    "WGS84",
+    "geodesy",
+    "maritime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "devDependencies": {}
+}
